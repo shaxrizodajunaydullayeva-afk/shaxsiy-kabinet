@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Ro‘yxatdan o‘ting, tizimga kiring va shaxsiy profilingizni boshqaring.">
+  <title>Shaxsiy kabinet — Hisobingizni boshqaring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <aside class="intro-panel" aria-label="Sayt haqida">
+      <a class="brand" href="#" aria-label="Bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">sh</span>
+        <span>shaxsiy<span class="brand-dot">.</span></span>
+      </a>
+      <div class="intro-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> SIZ UCHUN QULAY MAKON</span>
+        <h1>Shaxsiy<br>kabinet —<br><span>o‘z qo‘lingizda.</span></h1>
+        <p>Ma’lumotlaringizni bir joyda saqlang va hisobingizni istalgan vaqtda boshqaring.</p>
+        <div class="trust-note"><span class="shield-icon" aria-hidden="true">✓</span><span><b>Hisobingiz, nazoratingizda</b><small>Shaxsiy ma’lumotlaringiz shu brauzerda saqlanadi.</small></span></div>
+      </div>
+      <div class="intro-footer"><span class="footer-dot"></span> O‘ZBEK TILIDAGI SHAXSIY KABINET</div>
+      <div class="decor decor-one" aria-hidden="true"></div>
+      <div class="decor decor-two" aria-hidden="true"></div>
+    </aside>
+
+    <section class="content-panel">
+      <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">sh</span><span>shaxsiy<span class="brand-dot">.</span></span></div>
+
+      <section id="auth-view" class="auth-view" aria-live="polite">
+        <div class="auth-heading">
+          <span id="form-kicker" class="form-kicker">YANGI HISOB</span>
+          <h2 id="form-title">Xush kelibsiz!</h2>
+          <p id="form-description">Hisobingizni yaratish uchun ma’lumotlarni kiriting.</p>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Hisob amallari">
+          <button class="auth-tab active" id="register-tab" type="button" role="tab" aria-selected="true" aria-controls="register-form" data-mode="register">Ro‘yxatdan o‘tish</button>
+          <button class="auth-tab" id="login-tab" type="button" role="tab" aria-selected="false" aria-controls="login-form" data-mode="login">Tizimga kirish</button>
+        </div>
+
+        <form id="register-form" class="auth-form" novalidate>
+          <label class="field-label" for="register-name">Ism va familiya</label>
+          <div class="input-wrap">
+            <span class="field-icon" aria-hidden="true">♙</span>
+            <input id="register-name" name="name" type="text" autocomplete="name" placeholder="Masalan, Ali Valiyev" required>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label class="field-label" for="register-email">Elektron pochta</label>
+              <div class="input-wrap">
+                <span class="field-icon" aria-hidden="true">@</span>
+                <input id="register-email" name="email" type="email" autocomplete="email" placeholder="siz@namuna.uz" required>
+              </div>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="register-phone">Telefon raqami</label>
+              <div class="input-wrap">
+                <span class="field-icon phone-icon" aria-hidden="true">⌕</span>
+                <input id="register-phone" name="phone" type="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required>
+              </div>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label class="field-label" for="register-password">Parol</label>
+              <div class="input-wrap">
+                <span class="field-icon" aria-hidden="true">♧</span>
+                <input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Kamida 8 ta belgi" required>
+                <button class="password-toggle" type="button" data-toggle-password="register-password" aria-label="Parolni ko‘rsatish">◉</button>
+              </div>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="register-confirm">Parolni tasdiqlang</label>
+              <div class="input-wrap">
+                <span class="field-icon" aria-hidden="true">♧</span>
+                <input id="register-confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Parolni qayta kiriting" required>
+                <button class="password-toggle" type="button" data-toggle-password="register-confirm" aria-label="Parolni ko‘rsatish">◉</button>
+              </div>
+            </div>
+          </div>
+          <p class="form-error" id="register-error" role="alert"></p>
+          <button class="submit-button" type="submit"><span>Hisob yaratish</span><span class="button-arrow" aria-hidden="true">→</span></button>
+          <p class="form-footnote">Hisob yaratish orqali ma’lumotlaringiz ushbu brauzerda saqlanishiga rozilik bildirasiz.</p>
+        </form>
+
+        <form id="login-form" class="auth-form hidden" novalidate>
+          <label class="field-label" for="login-identifier">Elektron pochta yoki telefon raqami</label>
+          <div class="input-wrap">
+            <span class="field-icon" aria-hidden="true">@</span>
+            <input id="login-identifier" name="identifier" type="text" autocomplete="username" placeholder="Pochta yoki telefon raqamingiz" required>
+          </div>
+          <label class="field-label spaced-label" for="login-password">Parol</label>
+          <div class="input-wrap">
+            <span class="field-icon" aria-hidden="true">♧</span>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Parolingizni kiriting" required>
+            <button class="password-toggle" type="button" data-toggle-password="login-password" aria-label="Parolni ko‘rsatish">◉</button>
+          </div>
+          <div class="login-options">
+            <label class="check-label"><input id="remember-me" type="checkbox"><span class="custom-check" aria-hidden="true"></span>Meni eslab qolish</label>
+            <button class="text-button" type="button" data-mode="reset">Parolni unutdingizmi?</button>
+          </div>
+          <p class="form-error" id="login-error" role="alert"></p>
+          <button class="submit-button" type="submit"><span>Tizimga kirish</span><span class="button-arrow" aria-hidden="true">→</span></button>
+          <p class="switch-note">Hisobingiz yo‘qmi? <button class="text-button" type="button" data-mode="register">Ro‘yxatdan o‘ting</button></p>
+        </form>
+
+        <form id="reset-form" class="auth-form hidden" novalidate>
+          <label class="field-label" for="reset-email">Hisobga bog‘langan elektron pochta</label>
+          <div class="input-wrap">
+            <span class="field-icon" aria-hidden="true">@</span>
+            <input id="reset-email" name="email" type="email" autocomplete="email" placeholder="siz@namuna.uz" required>
+          </div>
+          <label class="field-label spaced-label" for="reset-password">Yangi parol</label>
+          <div class="input-wrap">
+            <span class="field-icon" aria-hidden="true">♧</span>
+            <input id="reset-password" name="password" type="password" autocomplete="new-password" placeholder="Kamida 8 ta belgi" required>
+            <button class="password-toggle" type="button" data-toggle-password="reset-password" aria-label="Parolni ko‘rsatish">◉</button>
+          </div>
+          <p class="reset-note">Mahalliy sinovda parol elektron xat orqali emas, shu oynada yangilanadi.</p>
+          <p class="form-error" id="reset-error" role="alert"></p>
+          <button class="submit-button" type="submit"><span>Parolni yangilash</span><span class="button-arrow" aria-hidden="true">→</span></button>
+          <p class="switch-note"><button class="text-button" type="button" data-mode="login">← Tizimga kirishga qaytish</button></p>
+        </form>
+      </section>
+
+      <section id="profile-view" class="profile-view hidden" aria-live="polite">
+        <header class="profile-top">
+          <div><span class="form-kicker">SHAXSIY KABINET</span><h2>Profilingiz</h2><p>Shaxsiy ma’lumotlaringizni boshqaring.</p></div>
+          <button id="logout-button" class="logout-button" type="button"><span aria-hidden="true">↪</span> Chiqish</button>
+        </header>
+        <div class="profile-card">
+          <div class="profile-summary">
+            <div id="profile-avatar" class="profile-avatar" aria-hidden="true">A</div>
+            <div class="profile-identity"><h3 id="profile-name">Foydalanuvchi</h3><p id="profile-email">—</p></div>
+            <span class="account-badge"><span></span> Faol hisob</span>
+          </div>
+          <div class="profile-divider"></div>
+          <form id="profile-form" class="profile-form" novalidate>
+            <div class="profile-section-heading"><div><h3>Shaxsiy ma’lumotlar</h3><p>Profilingizdagi ma’lumotlarni yangilang.</p></div><span class="edit-mark" aria-hidden="true">✎</span></div>
+            <label class="field-label" for="profile-name-input">Ism va familiya</label>
+            <div class="input-wrap"><span class="field-icon" aria-hidden="true">♙</span><input id="profile-name-input" name="name" type="text" autocomplete="name" required></div>
+            <label class="field-label spaced-label" for="profile-email-input">Elektron pochta</label>
+            <div class="input-wrap"><span class="field-icon" aria-hidden="true">@</span><input id="profile-email-input" name="email" type="email" autocomplete="email" required></div>
+            <label class="field-label spaced-label" for="profile-phone-input">Telefon raqami</label>
+            <div class="input-wrap"><span class="field-icon phone-icon" aria-hidden="true">⌕</span><input id="profile-phone-input" name="phone" type="tel" autocomplete="tel" required></div>
+            <p class="form-error" id="profile-error" role="alert"></p>
+            <button class="submit-button profile-save" type="submit"><span>O‘zgarishlarni saqlash</span><span class="button-arrow" aria-hidden="true">→</span></button>
+          </form>
+          <form id="change-password-form" class="password-form" novalidate>
+            <div class="profile-section-heading"><div><h3>Parol xavfsizligi</h3><p>Hisobingiz uchun yangi parol belgilang.</p></div><span class="edit-mark" aria-hidden="true">♧</span></div>
+            <label class="field-label" for="current-password">Amaldagi parol</label>
+            <div class="input-wrap"><span class="field-icon" aria-hidden="true">♧</span><input id="current-password" type="password" autocomplete="current-password" required placeholder="Amaldagi parolingiz"><button class="password-toggle" type="button" data-toggle-password="current-password" aria-label="Parolni ko‘rsatish">◉</button></div>
+            <label class="field-label spaced-label" for="new-password">Yangi parol</label>
+            <div class="input-wrap"><span class="field-icon" aria-hidden="true">♧</span><input id="new-password" type="password" autocomplete="new-password" required placeholder="Kamida 8 ta belgi"><button class="password-toggle" type="button" data-toggle-password="new-password" aria-label="Parolni ko‘rsatish">◉</button></div>
+            <p class="form-error" id="password-error" role="alert"></p>
+            <button class="secondary-button" type="submit">Parolni yangilash</button>
+          </form>
+        </div>
+        <p class="local-notice"><span aria-hidden="true">i</span> Hisob ma’lumotlari faqat shu qurilma va brauzerda saqlanadi.</p>
+      </section>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
